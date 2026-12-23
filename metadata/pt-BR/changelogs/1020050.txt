@@ -1,0 +1,13 @@
+* Reformular a apresentação dos repositórios para indicar instalações de fontes diferentes de f-droid.org
+
+* Alterar a prioridade dos repositórios globalmente e por app
+
+* Antifuncionalidades personalizadas agora ativadas por padrão, em vez de desativadas
+
+* Receber URLs de repositórios pelo recurso Compartilhar
+
+* Todas as atividades respeitam o tema claro/escuro
+
+* Ajustar o uso do armazenamento externo ao targetSdkVersion 29
+
+* F-Droid Basic atualizado para targetSdkVersion 34

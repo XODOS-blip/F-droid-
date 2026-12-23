@@ -1,0 +1,15 @@
+- Gestão de repositórios e espelhos reformulada (interface e código)
+
+- Prévia de novos repositórios
+
+- F-Droid e F-Droid Basic agora permitem atualizações automáticas em segundo plano
+
+- No Android 14, marcar apps com SDK-alvo não suportado como incompatíveis #2692
+
+- Toque longo copia links, permissões e versões nos detalhes (@Tobias_Groza)
+
+- Apps incompatíveis só aparecem se permitido nas configurações #41 (@pigpig)
+
+- Novas opções de gateways IPFS
+
+- Idioma por app (@Licaon-Kter)

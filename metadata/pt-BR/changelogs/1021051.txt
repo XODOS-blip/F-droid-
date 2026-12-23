@@ -1,0 +1,11 @@
+- Atualizador mais confiável em segundo plano
+- Nomes e resumos separados nas listas
+- Aviso: apps não atualizáveis pelo repo preferido
+- SDK 24 incompatível com Android 15
+- Prévia de espelhos em "Adicionar repo" melhorada (Thore!)
+- Atualizações automáticas em Xiaomi sem MIUI (Irate!)
+- Certificados raiz confiáveis (B.!)
+- Busca com diacríticos corrigida (Tobias!)
+- Antifuncionalidades atualizadas (Licaon!)
+- Tethered Net adicionada (linsui!)
+- Ignorar espaços ao adicionar espelhos (Tobias!)

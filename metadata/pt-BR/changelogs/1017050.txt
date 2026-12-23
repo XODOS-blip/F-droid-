@@ -1,0 +1,8 @@
+* Muitas correções de bugs.
+* Exibir ícones dos repositórios nas listas.
+* Exibir motivos das antifuncionalidades (quando disponíveis).
+* Atualizações automáticas sem extensão privilegiada (por enquanto, só no F-Droid Basic).
+* Exibir tamanho do app nos detalhes (modo especialista).
+* Nomes dos apps mais escuros para melhorar a leitura.
+* Restaurar estado de "Atualizar tudo" na aba Atualizações (@tunedal).
+* Restaurar aba ativa entre reinicializações do app

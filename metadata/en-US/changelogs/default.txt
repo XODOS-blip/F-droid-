@@ -1,0 +1,10 @@
+* Pull to refresh in My Apps (replaced menu item)
+* Ask for permissions during new onboarding screens
+* Show app permissions in app details
+* New automatic app update option: as soon as possible
+* Add app shortcuts for My Apps and Search
+* Sort new apps by added date in Discover
+* Search results show when apps were last updated
+* New loading animation for Discover screen
+* Show a 'beta' badge in app details with an opt-in toggle
+* Improve app list filter UX
